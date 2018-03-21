@@ -1,1 +1,1 @@
-Welcome to the tensorflow-model wiki!
+This repo is for Distributed Object detection training.
