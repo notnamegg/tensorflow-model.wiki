@@ -5,7 +5,7 @@
 \# docker pull notname/tensorflow-model:[`tag`]
 
 \# docker run --runtime=nvidia -it -p 3000:3000 -p 3001:3001 -p 3002:3002 \
--v [`your log dir`]:/tmp  --name [`your container name`] -d \
+-v [`your log dir`]:/tmp/trainlog  --name [`your container name`] -d \
 -v [`your dataset dir`]:/data/dataset notname/tensorflow-model:[`tag`]
 
 **Modify your config in /data/notnamegg-tensorflow-Distributed-training/models/research/object_detection/samples/configs/[`your config`]**
